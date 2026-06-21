@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1001,
+    "user": {
+      "id": 1,
+      "name": "Andi Pratama",
+      "email": "andi@example.com"
+    },
+    "product": {
+      "id": 101,
+      "name": "Keyboard Mechanical",
+      "price": 750000
+    },
+    "quantity": 1,
+    "total": 750000,
+    "status": "created",
+    "createdAt": "2026-04-24T08:00:00.000Z"
+  },
+  {
+    "id": 1002,
+    "user": {
+      "id": 2,
+      "name": "Sinta Maharani",
+      "email": "sinta@example.com"
+    },
+    "product": {
+      "id": 102,
+      "name": "Mouse Wireless",
+      "price": 250000
+    },
+    "quantity": 2,
+    "total": 500000,
+    "status": "created",
+    "createdAt": "2026-04-24T07:50:10.298Z"
+  },
+  {
+    "id": 1003,
+    "user": {
+      "id": 2,
+      "name": "Sinta Maharani",
+      "email": "sinta@example.com"
+    },
+    "product": {
+      "id": 102,
+      "name": "Mouse Wireless",
+      "price": 250000
+    },
+    "quantity": 1,
+    "total": 250000,
+    "status": "created",
+    "createdAt": "2026-04-27T01:35:28.935Z"
+  },
+  {
+    "id": 1004,
+    "user": {
+      "id": 1,
+      "name": "Andi Pratama",
+      "email": "andi@example.com"
+    },
+    "product": {
+      "id": 101,
+      "name": "Keyboard Mechanical",
+      "price": 750000
+    },
+    "quantity": 1,
+    "total": 750000,
+    "status": "created",
+    "createdAt": "2026-04-29T00:41:38.816Z"
+  },
+  {
+    "id": 1005,
+    "user": {
+      "id": 1,
+      "name": "Andi Pratama",
+      "email": "andi@example.com"
+    },
+    "product": {
+      "id": 101,
+      "name": "Keyboard Mechanical",
+      "price": 750000
+    },
+    "quantity": 1,
+    "total": 750000,
+    "status": "created",
+    "createdAt": "2026-04-29T13:04:03.387Z"
+  },
+  {
+    "id": 1006,
+    "user": {
+      "id": 1,
+      "name": "Andi Pratama",
+      "email": "andi@example.com"
+    },
+    "product": {
+      "id": 101,
+      "name": "Keyboard Mechanical",
+      "price": 750000
+    },
+    "quantity": 1,
+    "total": 750000,
+    "status": "created",
+    "createdAt": "2026-04-29T13:17:59.974Z"
+  }
+]
